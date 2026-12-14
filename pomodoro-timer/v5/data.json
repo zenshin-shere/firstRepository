@@ -1,0 +1,10 @@
+{
+  "settings": {
+    "work_minutes": 25,
+    "break_minutes": 5,
+    "phone_notify": true,
+    "ntfy_topic": "ntfy1"
+  },
+  "records": {},
+  "logs": []
+}

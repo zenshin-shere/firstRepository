@@ -6,7 +6,9 @@
   },
   "settings": {
     "work_minutes": 25.0,
-    "break_minutes": 5.0
+    "break_minutes": 5.0,
+    "phone_notify": true,
+    "ntfy_topic": "hoge"
   },
   "records": {
     "2026-12-03": 1
@@ -16,7 +18,7 @@
       "date": "2026-12-03",
       "time": "13:48",
       "minutes": 1.0,
-      "memo": "テスト"
+      "memo": "hoge"
     }
   ]
 }
