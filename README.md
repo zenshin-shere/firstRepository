@@ -1,3 +1,2 @@
 共有用のリポジドリです
-URL:
-https://github.com/zenshin-shere/firstRepository
+公開設定になってますので個人情報はできる限り入れないようにしています。
